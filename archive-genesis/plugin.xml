@@ -1,0 +1,5 @@
+<plugins>
+    <plugin id="org.labs.genesis"
+            url="https://nomena-1918.github.io/archive-genesis/genesis-intellij-0.0.1.zip"
+            version="0.0.1"/>
+</plugins>
